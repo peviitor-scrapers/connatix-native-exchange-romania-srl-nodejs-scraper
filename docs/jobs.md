@@ -10,8 +10,8 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. PLOIEŞTI, NR.36-36N, 38, ET.2 |
 | Website | [https://jwx.com](https://jwx.com) |
 | Careers | [https://jwx.com/careers](https://jwx.com/careers) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-23T13:24:10.820Z_
+_Generated: 2026-12-24T13:31:15.878Z_
